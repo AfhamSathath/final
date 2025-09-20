@@ -1,0 +1,108 @@
+/* ===== NAVBAR ===== */
+header {
+  background: #111827; /* Dark navbar */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  padding: 1rem 0;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: white; /* White logo */
+}
+
+.logo span {
+  color: var(--secondary);
+}
+
+.nav-menu {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-link {
+  font-weight: 600;
+  color: white; /* White links */
+  position: relative;
+}
+
+.nav-link:hover {
+  color: var(--secondary);
+}
+
+/* ===== HEADINGS ===== */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: #000 !important; /* Black headings */
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.6rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  border: none;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-outline {
+  background: var(--primary);
+  color: white;
+}
+
+/* On Hover: White background, Black text */
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-outline:hover {
+  background: white !important;
+  color: black !important;
+  border: 1px solid black;
+  transform: translateY(-2px);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #0c0c0c; /* Dark footer */
+  color: #d1d5db;
+  padding: 2rem;
+  margin-top: auto;
+}
+
+.footer-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+}
+
+.footer-links h4 {
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.footer-links a {
+  color: #9ca3af;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  border-top: 1px solid #374151;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+  background-color: #0c0c0c;
+}
